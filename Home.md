@@ -1,4 +1,4 @@
 Welcome to the sample-wiki wiki!
 
 
-[Relative Link](/)
+[[Relative Link|Inserting Code Snippets]]
